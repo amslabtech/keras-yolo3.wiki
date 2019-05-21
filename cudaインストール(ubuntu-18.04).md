@@ -15,3 +15,7 @@ export LD_LIBRARY_PATH="/usr/local/cuda/lib64:$LD_LIBRARY_PATH"
 https://developer.nvidia.com/rdp/cudnn-download
 Download cuDNN v7.5.1 (April 22, 2019), for CUDA 10.0
 cuDNN Developer Library for Ubuntu18.04 (Deb)
+
+```
+sudo  dpkg -i Downloads/libcudnn7-dev_7.5.1.10-1+cuda10.0_amd64.deb
+```
