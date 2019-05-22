@@ -7,7 +7,7 @@ sudo apt-get update
 sudo apt-get install cuda
 sudo reboot
 ```
-add in .bashrc
+Adding the following into the bashrc
 ```
 export PATH="/usr/local/cuda/bin:$PATH"
 export LD_LIBRARY_PATH="/usr/local/cuda/lib64:$LD_LIBRARY_PATH"
